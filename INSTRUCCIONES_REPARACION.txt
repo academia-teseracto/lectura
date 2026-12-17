@@ -1,0 +1,13 @@
+TESERACTO | Reparación del portal lectura · v2.1
+
+Repositorio exacto: https://github.com/academia-teseracto/lectura
+1. Descomprime este ZIP.
+2. En la raíz del repositorio (rama main), pulsa Add file > Upload files.
+3. Arrastra el index.html de la raíz y la carpeta lectura-profunda (contiene un index.html de redirección). No subas el ZIP ni la carpeta exterior. Confirma los cambios.
+4. Settings > Pages: si no está activado, selecciona Deploy from a branch, main, / (root), Save.
+5. Una vez desplegado, abre https://academia-teseracto.github.io/lectura/
+También funcionará la antigua ruta /lectura/lectura-profunda/.
+
+No borres README.md ni otros archivos. No uses este ZIP en lengua ni lectoescritura.
+El index principal incluye todos los datos, estilos, logotipo y scripts. Los textos privados siguen fuera del portal público.
+Si quieres comprobarlo antes de publicar, abre el index.html de la raíz con un navegador.
